@@ -54,15 +54,16 @@ export const STEAM_VANITY = "stonebindercuffs"
 
 // Featured games showcased on the Games page with achievement progress.
 export const STEAM_FEATURED_GAMES = [
-	{ appid: 582010, title: "Monster Hunter: World" },
+  { appid: 582010, title: "Monster Hunter: World" },
+  { appid: 2246340, title: "Monster Hunter Wilds" },
 	{ appid: 475150, title: "Titan Quest Anniversary Edition" },
-	{ appid: 304390, title: "For Honor" },
 	{ appid: 230410, title: "Warframe" },
-	{ appid: 221910, title: "The Stanley Parable" },
-	{ appid: 550, title: "Left 4 Dead 2" },
+	{ appid: 582660, title: "Black Desert" },
+  { appid: 304390, title: "For Honor" },
 ]
 
 // A separate, personally-curated list shown on the Games page.
 export const STEAM_FAVORITE_GAMES = [
-	{ appid: 475150, title: "Titan Quest Anniversary Edition" },
+  { appid: 475150, title: "Titan Quest Anniversary Edition" },
+	{ appid: 2246340, title: "Monster Hunter Wilds"},
 ]
